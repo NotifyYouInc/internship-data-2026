@@ -1,10 +1,10 @@
-company,new_listings_march,still_active
-Amazon,25,yes
-Red Bull,114,yes
-Disney,96,yes
-Intel,45,yes
-Cloudflare,33,yes
-Ingram Micro,33,yes
-Sony Pictures,29,yes
-Microsoft,21,yes
-Meta,16,yes
+company,new_listings_march
+Amazon,25
+Red Bull,114
+Disney,96
+Intel,45
+Cloudflare,33
+Ingram Micro,33
+Sony Pictures,29
+Microsoft,21
+Meta,16
